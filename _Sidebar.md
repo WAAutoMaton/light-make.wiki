@@ -1,1 +1,0 @@
-[首页](https://github.com/WAAutoMaton/light-make/wiki/首页)
